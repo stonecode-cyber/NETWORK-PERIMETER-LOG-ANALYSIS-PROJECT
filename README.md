@@ -1,6 +1,7 @@
 # NETWORK-PERIMETER-LOG-ANALYSIS-PROJECT
 THIS IS MY NETWORK PERIMETER LOG ANALYSIS HANDS ON PRACTICAL PROJECT
 Perimeter Protection & Log Forensics Lab: Security Monitoring & Breach Analysis. A hands-on threat hunting and log analysis project focusing on perimeter defense, reconnaissance detection, credential attacks, command-and-control (C2) beaconing, lateral movement, and data exfiltration analysis using Linux command-line utilities.
+
 Table of Contents
 1. Project Overview
 2. Log Sources & Analysis Scope
